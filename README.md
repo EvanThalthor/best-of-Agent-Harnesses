@@ -675,3 +675,9 @@ The skills in [skills/](skills/) are MIT-licensed, so you can copy them into any
 | Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
 | Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
 | Price | **Free** | $49/user/mo | $29/user/mo |
+
+
+## 📌 使用说明
+本仓库资源仅供学习参考，请合理合规使用。
+使用中有疑问，可在 Issue 留言交流。
+感谢支持，欢迎 Star ⭐
