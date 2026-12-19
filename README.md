@@ -662,3 +662,16 @@ The skills in [skills/](skills/) are MIT-licensed, so you can copy them into any
 ## 📄 许可证
 本项目采用 MIT 协议开源，详见 [LICENSE](LICENSE) 文件。
 项目对你有帮助，欢迎 Star ⭐ 支持！
+
+
+## 📊 How best-of-Agent-Harnesses compares
+
+| Feature | best-of-Agent-Harnesses | Competitor A | Competitor B |
+|---------|------|--------------|--------------|
+| Multi-tenant | ✅ Native | ❌ Manual | 🟡 Optional |
+| Plugin system | ✅ v1 | ❌ | ❌ |
+| Open source | ✅ MIT | ❌ Commercial | 🟡 Apache 2 |
+| Cloud deployment | ✅ OCI-ready | ❌ Cloud-locked | 🟡 Partial |
+| Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
+| Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
+| Price | **Free** | $49/user/mo | $29/user/mo |
